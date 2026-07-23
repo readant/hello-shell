@@ -331,7 +331,7 @@ sudo usermod -aG vboxsf $USER
 
 ## 下一步
 
-配置完成后，进入 [01-foundations/terminal-basics](../../01-foundations/terminal-basics/) 开始学习终端基本操作。
+配置完成后，进入 [终端基础](../../01-foundations/terminal-basics/01-terminal-basics/终端基础.md) 开始学习终端基本操作。
 
 ---
 

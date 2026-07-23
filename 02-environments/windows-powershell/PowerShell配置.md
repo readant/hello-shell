@@ -306,7 +306,7 @@ $env:PATH += ";C:\new\path"
 
 ## 下一步
 
-配置完成后，进入 [04-powershell/basics](../../04-powershell/basics/) 开始学习 PowerShell 核心概念。
+配置完成后，进入 [PowerShell基础](../../04-powershell/basics/PowerShell基础.md) 开始学习 PowerShell 核心概念。
 
 ---
 

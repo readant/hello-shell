@@ -96,13 +96,12 @@ echo "磁盘: $(df -h / | awk 'NR==2{print $5}')"
 ├── 05-practical-skills/     实用技能 · 管道、grep、sed、awk、正则
 ├── 06-advanced/             进阶主题 · 信号、调试、性能、安全
 ├── 07-configuration/        环境美化 · 主题、插件、Dotfiles 管理
-├── 08-multiplexing/         多任务管理 · tmux 完全指南
+├── 08-multiplexing/         多任务管理 · tmux / Screen
 ├── 09-remote-connections/   远程连接 · SSH、密钥管理、端口转发
 ├── 10-projects/             实战项目 · 备份工具、系统监控、日志分析
-├── 11-troubleshooting/      常见问题 · 排错指南
+├── 11-troubleshooting/      常见问题 · 权限/网络/Shell差异/性能排错
 ├── 12-resources/            学习资源 · 书籍、课程、工具推荐
 ├── appendix/                附录 · 速查表、练习题、术语表
-├── README.md
 ├── quick-start.md
 ├── CONTRIBUTING.md
 └── LICENSE

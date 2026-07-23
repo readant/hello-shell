@@ -384,4 +384,4 @@ ssh test
 
 ## 下一步
 
-完成本阶段后，进入 [07-practice-projects](../07-practice-projects/) 进行综合实战。
+完成本阶段后，进入 [综合实战](../07-practice-projects/综合实战.md) 进行综合实战。

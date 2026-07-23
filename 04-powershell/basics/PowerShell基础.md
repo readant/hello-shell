@@ -410,7 +410,7 @@ try {
 
 ## 下一步
 
-完成后，进入 [cmdlets](../cmdlets/) 学习更多常用 Cmdlet。
+完成后，可以继续探索 [PowerShell 官方文档](https://learn.microsoft.com/zh-cn/powershell/) 学习更多常用 Cmdlet。
 
 ---
 
