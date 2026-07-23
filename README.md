@@ -89,7 +89,6 @@ echo "磁盘: $(df -h / | awk 'NR==2{print $5}')"
 ## 目录一览
 
 ```
-hello-shell/
 ├── 01-foundations/          基础概念 · 什么是 Shell、终端、脚本
 ├── 02-environments/         环境搭建 · PowerShell / WSL2 / Kali / Git Bash
 ├── 03-core-syntax/          核心语法 · 变量、条件、循环、函数、数组
@@ -102,7 +101,11 @@ hello-shell/
 ├── 10-projects/             实战项目 · 备份工具、系统监控、日志分析
 ├── 11-troubleshooting/      常见问题 · 排错指南
 ├── 12-resources/            学习资源 · 书籍、课程、工具推荐
-└── appendix/                附录 · 速查表、练习题、术语表
+├── appendix/                附录 · 速查表、练习题、术语表
+├── README.md
+├── quick-start.md
+├── CONTRIBUTING.md
+└── LICENSE
 ```
 
 每个章节包含：**理论讲解**（大白话）+ **示例脚本**（可运行、有注释）+ **动手练习**
