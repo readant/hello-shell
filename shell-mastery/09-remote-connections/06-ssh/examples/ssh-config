@@ -1,0 +1,87 @@
+# SSH 配置文件示例
+# 保存到 ~/.ssh/config
+
+# ===========================================
+# 默认设置
+# ===========================================
+
+Host *
+    # 心跳间隔，防止断开
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+    
+    # SSH 代理转发
+    ForwardAgent no
+    
+    # 加密算法
+    Ciphers aes128-ctr,aes192-ctr,aes256-ctr
+    MACs hmac-sha2-256,hmac-sha2-512
+    
+    # 连接超时
+    ConnectTimeout 30
+
+# ===========================================
+# 个人服务器
+# ===========================================
+
+Host myserver
+    HostName 192.168.1.100
+    User admin
+    Port 22
+    IdentityFile ~/.ssh/id_ed25519
+    ServerAliveInterval 60
+    ServerAliveCountMax 3
+
+# ===========================================
+# 工作服务器
+# ===========================================
+
+Host work
+    HostName work.example.com
+    User developer
+    Port 2222
+    IdentityFile ~/.ssh/id_ed25519_work
+    ForwardAgent yes
+    
+    # 代理跳板机
+    # ProxyJump jump-server
+
+# ===========================================
+# GitHub
+# ===========================================
+
+Host github.com
+    HostName github.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519_github
+    IdentitiesOnly yes
+
+# ===========================================
+# GitLab
+# ===========================================
+
+Host gitlab.com
+    HostName gitlab.com
+    User git
+    IdentityFile ~/.ssh/id_ed25519_gitlab
+    IdentitiesOnly yes
+
+# ===========================================
+# Docker Machine (本地虚拟机)
+# ===========================================
+
+Host docker-machine
+    HostName 192.168.99.100
+    User docker
+    Port 22
+    IdentityFile ~/.docker/machine/machines/default/id_rsa
+
+# ===========================================
+# 端口转发示例
+# ===========================================
+
+# 访问本地 8080 端口 → 实际访问远程 80 端口
+# ssh -L 8080:localhost:80 myserver
+
+# 访问本地 3307 端口 → 实际访问远程 MySQL 3306 端口
+# ssh -L 3307:localhost:3306 myserver
