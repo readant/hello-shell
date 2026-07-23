@@ -238,4 +238,4 @@ command &> all.log          # 所有输出到文件
 
 ## 下一步
 
-完成本阶段后，进入 [03-shortcuts-cheatsheet](../03-shortcuts-cheatsheet/) 学习快捷键和速查表。
+完成本阶段后，进入 [03-shortcuts-cheatsheet](../../appendix/cheat-sheets/03-shortcuts-cheatsheet/) 学习快捷键和速查表。

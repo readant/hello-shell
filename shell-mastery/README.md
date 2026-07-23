@@ -1,4 +1,4 @@
-# 🐚 Shell Mastery
+# Hello-Shell
 
 <p align="center">
   <strong>一套系统化的 Shell 学习笔记</strong><br>
@@ -6,7 +6,7 @@
 </p>
 
 <p align="center">
-  <img src="https://img.shields.io/badge/31_个可运行脚本-边学边练-ff6f00?style=for-the-badge" alt="可运行脚本">
+  <img src="https://img.shields.io/badge/35_个可运行脚本-边学边练-ff6f00?style=for-the-badge" alt="可运行脚本">
   <img src="https://img.shields.io/badge/三环境覆盖-Windows%20%7C%20Linux%20%7C%20macOS-0078d4?style=for-the-badge" alt="环境">
   <img src="https://img.shields.io/badge/MIT_协议-自由使用-00ab6b?style=for-the-badge" alt="license">
 </p>
@@ -20,7 +20,7 @@
 和一般教程不太一样的地方：
 
 - 每个章节标了**预计学习时间**，方便你安排进度
-- 示例不是截图，是 **31 个可以 clone 下来直接跑的脚本**
+- 示例不是截图，是 **35 个可以 clone 下来直接跑的脚本**
 - 附带 **9 道练习题**和参考答案，边学边练
 - 同时覆盖 **Windows / WSL2 / Kali** 三个环境，不用自己到处找资料对比
 
@@ -64,7 +64,7 @@ echo "磁盘: $(df -h / | awk 'NR==2{print $5}')"
 
 ---
 
-## 📚 学习路径
+## 学习路径
 
 ```
  第一阶段 入门 (1-3 天)                    第二阶段 打基础 (1-2 周)
@@ -86,10 +86,10 @@ echo "磁盘: $(df -h / | awk 'NR==2{print $5}')"
 
 ---
 
-## 🗂️ 目录一览
+## 目录一览
 
 ```
-shell-mastery/
+hello-shell/
 ├── 01-foundations/          基础概念 · 什么是 Shell、终端、脚本
 ├── 02-environments/         环境搭建 · PowerShell / WSL2 / Kali / Git Bash
 ├── 03-core-syntax/          核心语法 · 变量、条件、循环、函数、数组
@@ -109,17 +109,17 @@ shell-mastery/
 
 ---
 
-## 💼 实战项目
+## 实战项目
 
 | 项目 | 难度 | 你会用到 |
 |------|------|---------|
-| **🗂️ 自动备份工具** | ⭐ | cron 定时任务、tar 压缩、增量备份逻辑 |
-| **📊 系统监控脚本** | ⭐⭐ | 进程管理、数据采集、格式化输出 |
-| **📈 日志分析器** | ⭐⭐⭐ | grep/awk 文本处理、正则、统计报告 |
+| **自动备份工具** | ⭐ | cron 定时任务、tar 压缩、增量备份逻辑 |
+| **系统监控脚本** | ⭐⭐ | 进程管理、数据采集、格式化输出 |
+| **日志分析器** | ⭐⭐⭐ | grep/awk 文本处理、正则、统计报告 |
 
 > 代码在 [`10-projects/`](10-projects/) 目录下，每个脚本都有详细注释，可以直接 `--help` 查看用法。
 
-## ❓ 常见问题
+## 常见问题
 
 **完全没基础能学吗？**
 能。第一个脚本只需要一行 `echo "Hello"`。
@@ -137,7 +137,7 @@ shell-mastery/
 
 ---
 
-## 🤝 欢迎一起完善
+## 欢迎一起完善
 
 一个人整理难免有疏漏，这份笔记需要大家的帮助：
 
@@ -151,6 +151,6 @@ shell-mastery/
 
 ---
 
-## 📄 开源协议
+## 开源协议
 
 [MIT 许可证](LICENSE) — 自由使用、修改、分享。

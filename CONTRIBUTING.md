@@ -1,6 +1,6 @@
 # 贡献指南
 
-感谢你对 Shell Mastery 的关注！我们欢迎所有形式的贡献。
+感谢你对 Hello-Shell 的关注！我们欢迎所有形式的贡献。
 
 ---
 
@@ -10,7 +10,7 @@
 
 如果你发现了错误或有改进建议：
 
-1. 搜索已有的 [Issues](https://github.com/your-username/shell-mastery/issues)，确认没有重复
+1. 搜索已有的 [Issues](https://github.com/你的用户名/hello-shell/issues)，确认没有重复
 2. 创建新的 Issue，包含：
    - 清晰的标题
    - 详细的问题描述

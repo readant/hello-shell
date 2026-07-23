@@ -184,4 +184,4 @@ ls -l
 
 ## 下一步
 
-完成本阶段后，进入 [05-practical-skills](../../05-practical-skills/) 学习更多实用命令。
+完成本阶段后，进入 [05-practical-skills](../../../05-practical-skills/) 学习更多实用命令。

@@ -52,7 +52,7 @@ docker run -it --name shell-learn ubuntu bash
 ## 运行第一个脚本
 
 ```bash
-cd shell-mastery
+cd hello-shell
 bash 01-foundations/what-is-shell/01-basics/examples/01-hello.sh
 
 # 输出：

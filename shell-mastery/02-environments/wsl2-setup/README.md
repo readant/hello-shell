@@ -382,7 +382,7 @@ gedit &  # 启动文本编辑器
 
 ## 下一步
 
-安装完成后，进入 [03-core-syntax](../03-core-syntax/) 开始学习 Shell 脚本核心语法。
+安装完成后，进入 [03-core-syntax](../../03-core-syntax/) 开始学习 Shell 脚本核心语法。
 
 ---
 

@@ -64,7 +64,7 @@ sh script.sh
 source script.sh
 ```
 
-## 🎯 动手练习
+## 动手练习
 
 ### 练习1：Hello World
 在 `examples/` 目录下创建 `hello.sh`，输出你的名字。
@@ -82,6 +82,6 @@ source script.sh
 - [ ] 我能独立创建并执行一个 .sh 文件
 - [ ] 我理解 `chmod +x` 的含义
 
-## ➡️ 下一步
+## 下一步
 
-完成本阶段后，进入 [03-core-syntax](../../03-core-syntax/) 学习变量、条件、循环等核心语法。
+完成本阶段后，进入 [03-core-syntax](../../../03-core-syntax/) 学习变量、条件、循环等核心语法。
