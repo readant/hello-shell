@@ -9,11 +9,13 @@
 Git Bash 是随 Git for Windows 一起安装的终端模拟器，提供了 Bash Shell 环境。它不是完整的 Linux，但足够用来学习 Shell 脚本基础。
 
 **优点：**
+
 - 安装简单（装 Git 就有）
 - 对 Windows 友好，能访问 Windows 文件系统
 - 自带常用 Linux 命令（ls、grep、awk 等）
 
 **局限：**
+
 - 不是完整的 Linux 环境（没有 apt、systemd 等）
 - 部分命令行为和 Linux 略有差异
 - 文件路径使用 `/c/Users/...` 格式而非 `/home/...`
@@ -24,8 +26,8 @@ Git Bash 是随 Git for Windows 一起安装的终端模拟器，提供了 Bash 
 
 ### 1. 下载
 
-- 官网：https://git-scm.com/download/win
-- 国内镜像：https://registry.npmmirror.com/binary.html?path=git-for-windows/
+- 官网：<https://git-scm.com/download/win>
+- 国内镜像：<https://registry.npmmirror.com/binary.html?path=git-for-windows/>
 
 ### 2. 安装
 
@@ -39,6 +41,7 @@ Git Bash 是随 Git for Windows 一起安装的终端模拟器，提供了 Bash 
 ### 3. 验证安装
 
 打开 Git Bash，运行：
+
 ```bash
 bash --version
 # 应该看到类似：GNU bash, version 5.x.x ...
@@ -117,6 +120,7 @@ unix2dos script.sh
 ### 问题 4：某些命令不存在
 
 Git Bash 不是完整 Linux，部分命令可能缺失。解决方案：
+
 - 用 Git Bash 自带的命令替代
 - 安装 WSL2 获得完整 Linux 环境
 - 参考 `02-environments/wsl2-setup/` 安装 WSL2
@@ -126,7 +130,7 @@ Git Bash 不是完整 Linux，部分命令可能缺失。解决方案：
 ## Git Bash vs WSL2
 
 | 特性 | Git Bash | WSL2 |
-|------|----------|------|
+| ------ | ---------- | ------ |
 | 安装难度 | 简单 | 略复杂 |
 | Linux 兼容性 | 部分 | 完整 |
 | 适合学习 Shell 基础 | 适合 | 更好 |

@@ -25,3 +25,5 @@ desktop.ini
 # Environment files
 .env
 .env.local
+# 草稿
+drafts/

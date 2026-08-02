@@ -52,16 +52,16 @@ log() {
     local level=$1
     local msg=$2
     local timestamp=$(date '+%Y-%m-%d %H:%M:%S')
-    
+
     case $level in
         INFO)  color=$GREEN ;;
         WARN)  color=$YELLOW ;;
         ERROR) color=$RED ;;
         *)     color=$NC ;;
     esac
-    
+
     echo -e "${color}[$timestamp] [$level] $msg${NC}"
-    
+
     if [[ -n "$LOG_FILE" ]]; then
         echo "[$timestamp] [$level] $msg" >> "$LOG_FILE"
     fi
@@ -121,11 +121,11 @@ perform_backup() {
     local source_name=$(basename "$source")
     local timestamp=$(date '+%Y%m%d_%H%M%S')
     local backup_name="${source_name}_${timestamp}"
-    
+
     if [[ $COMPRESS -eq 1 ]]; then
         local archive="${DEST_DIR}/${backup_name}.tar.gz"
         log INFO "创建压缩备份: $archive"
-        
+
         if [[ $VERBOSE -eq 1 ]]; then
             tar -czf "$archive" -C "$(dirname "$source")" "$source_name"
         else
@@ -134,28 +134,28 @@ perform_backup() {
     else
         local target="${DEST_DIR}/${backup_name}"
         log INFO "创建备份: $target"
-        
+
         if [[ $VERBOSE -eq 1 ]]; then
             cp -r "$source" "$target"
         else
             cp -r "$source" "$target" 2>/dev/null
         fi
     fi
-    
+
     log INFO "备份完成！"
 }
 
 # -------- 清理旧备份 --------
 cleanup_old() {
     log INFO "清理旧备份，保留最近 $KEEP_COUNT 个"
-    
+
     local pattern
     if [[ $COMPRESS -eq 1 ]]; then
         pattern="*.tar.gz"
     else
         pattern="*"
     fi
-    
+
     # 按时间排序，删除旧的
     ls -1t ${DEST_DIR}/${pattern} 2>/dev/null | tail -n +$((KEEP_COUNT + 1)) | while read -r file; do
         if [[ -n "$file" ]]; then
@@ -168,16 +168,16 @@ cleanup_old() {
 # -------- 主函数 --------
 main() {
     log INFO "开始备份: $BACKUP_DIR"
-    
+
     # 创建目标目录
     mkdir -p "$DEST_DIR"
-    
+
     # 执行备份
     perform_backup
-    
+
     # 清理旧备份
     cleanup_old
-    
+
     log INFO "所有操作完成！"
 }
 

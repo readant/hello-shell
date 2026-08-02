@@ -25,19 +25,19 @@ Kali Linux 是基于 Debian 的 Linux 发行版，专为数字取证和渗透测
 
 #### 选项 A：VirtualBox（免费）
 
-1. 下载 VirtualBox：https://www.virtualbox.org/wiki/Downloads
+1. 下载 VirtualBox：<https://www.virtualbox.org/wiki/Downloads>
 2. 运行安装程序，按默认设置安装
 3. 安装完成后重启电脑
 
 #### 选项 B：VMware Workstation Player（个人使用免费）
 
-1. 下载 VMware Workstation Player：https://www.vmware.com/products/workstation-player.html
+1. 下载 VMware Workstation Player：<https://www.vmware.com/products/workstation-player.html>
 2. 运行安装程序，按默认设置安装
 3. 安装完成后重启电脑
 
 ### 步骤 2：下载 Kali Linux 镜像
 
-1. 访问 Kali Linux 官网：https://www.kali.org/get-kali/
+1. 访问 Kali Linux 官网：<https://www.kali.org/get-kali/>
 2. 选择 **"Virtual Machines"** 选项卡
 3. 下载 **"Kali Linux 64-bit (VirtualBox/VMware)"** 预构建镜像
    - 文件名通常为：`kali-linux-2024.x-virtualbox-amd64.7z` 或类似
@@ -66,7 +66,7 @@ Kali Linux 是基于 Debian 的 Linux 发行版，专为数字取证和渗透测
 #### 推荐配置
 
 | 资源 | 推荐配置 | 最低配置 |
-|------|----------|----------|
+| ------ | ---------- | ---------- |
 | CPU | 4 核 | 2 核 |
 | 内存 | 4GB | 2GB |
 | 硬盘 | 50GB | 20GB |
@@ -96,6 +96,7 @@ Kali Linux 是基于 Debian 的 Linux 发行版，专为数字取证和渗透测
    - 用户名：`kali`
    - 密码：`kali`
 3. 立即修改密码：
+
    ```bash
    passwd
    ```
@@ -139,6 +140,7 @@ sudo reboot
 1. 虚拟机菜单 → 设备 → 共享文件夹 → 共享文件夹设置
 2. 添加共享文件夹，选择 Windows 上的目录
 3. 在 Kali 中挂载：
+
    ```bash
    sudo mkdir /mnt/shared
    sudo mount -t vboxsf shared /mnt/shared
@@ -149,6 +151,7 @@ sudo reboot
 1. 虚拟机菜单 → 设置 → 选项 → 共享文件夹
 2. 启用共享文件夹，添加 Windows 目录
 3. 在 Kali 中访问：
+
    ```bash
    ls /mnt/hgfs/
    ```
@@ -275,10 +278,12 @@ curl -O https://example.com/file.txt
 ### 问题 1：虚拟机启动失败
 
 **可能原因**：
+
 - 虚拟化未启用
 - 与其他虚拟化软件冲突
 
 **解决方案**：
+
 1. 检查 BIOS 中虚拟化是否启用
 2. 卸载其他虚拟化软件（如 Hyper-V）
 3. 以管理员身份运行虚拟化软件
@@ -286,6 +291,7 @@ curl -O https://example.com/file.txt
 ### 问题 2：网络连接问题
 
 **解决方案**：
+
 ```bash
 # 检查网络服务
 sudo systemctl status networking
@@ -300,8 +306,10 @@ cat /etc/network/interfaces
 ### 问题 3：分辨率太小
 
 **解决方案**：
+
 1. 安装 Guest Additions（VirtualBox）
 2. 或安装 open-vm-tools（VMware）：
+
    ```bash
    sudo apt install -y open-vm-tools-desktop
    sudo reboot
@@ -310,6 +318,7 @@ cat /etc/network/interfaces
 ### 问题 4：共享文件夹无法访问
 
 **解决方案**：
+
 ```bash
 # 检查用户是否在 vboxsf 组中
 groups

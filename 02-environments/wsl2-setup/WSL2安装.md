@@ -66,7 +66,7 @@ Restart-Computer
 
 #### 步骤 4：下载并安装 WSL2 Linux 内核更新包
 
-1. 访问微软官方下载页面：https://aka.ms/wsl2kernel
+1. 访问微软官方下载页面：<https://aka.ms/wsl2kernel>
 2. 下载 `wsl_update_x64.msi`
 3. 运行安装程序
 
@@ -93,6 +93,7 @@ wsl --install -d Ubuntu-20.04
 ### 问题 1：找不到安装包 `wsl.2.6.3.0.x64.msi`
 
 **错误信息**：
+
 ```
 The feature you are trying to use is on a network resource that is unavailable.
 ```
@@ -102,15 +103,17 @@ The feature you are trying to use is on a network resource that is unavailable.
 #### 方案 A：指定本地缓存路径
 
 1. 在错误对话框的 "Use source" 框中输入：
+
    ```
    C:\Users\你的用户名\AppData\Local\Temp\
    ```
+
 2. 点击 "Browse" 手动查找安装包
 3. 如果找不到，尝试方案 B
 
 #### 方案 B：重新下载安装包
 
-1. 访问微软官方下载页面：https://aka.ms/wsl2kernel
+1. 访问微软官方下载页面：<https://aka.ms/wsl2kernel>
 2. 下载 `wsl_update_x64.msi`
 3. 在错误对话框中指定下载路径
 
@@ -133,6 +136,7 @@ wsl --install -d Ubuntu
 ### 问题 2：虚拟化未启用
 
 **错误信息**：
+
 ```
 WslRegisterDistribution failed with error: 0x80370102
 ```
@@ -140,6 +144,7 @@ WslRegisterDistribution failed with error: 0x80370102
 **解决方案**：
 
 1. **检查虚拟化是否启用**：
+
    ```powershell
    # 打开任务管理器 → 性能 → CPU
    # 查看"虚拟化"是否显示"已启用"
@@ -152,6 +157,7 @@ WslRegisterDistribution failed with error: 0x80370102
    - 保存并退出
 
 3. **启用 Hyper-V（如果需要）**：
+
    ```powershell
    dism.exe /online /enable-feature /featurename:Hyper-V-All /all /norestart
    ```
@@ -159,6 +165,7 @@ WslRegisterDistribution failed with error: 0x80370102
 ### 问题 3：安装后无法启动 Ubuntu
 
 **错误信息**：
+
 ```
 WslRegisterDistribution failed with error: 0x800701bc
 ```
@@ -166,16 +173,19 @@ WslRegisterDistribution failed with error: 0x800701bc
 **解决方案**：
 
 1. **确保 WSL2 内核已安装**：
+
    ```powershell
    wsl --update
    ```
 
 2. **设置 WSL2 为默认版本**：
+
    ```powershell
    wsl --set-default-version 2
    ```
 
 3. **重新安装 Ubuntu**：
+
    ```powershell
    wsl --unregister Ubuntu
    wsl --install -d Ubuntu
@@ -188,12 +198,14 @@ WslRegisterDistribution failed with error: 0x800701bc
 **解决方案**：
 
 1. **检查 DNS 配置**：
+
    ```bash
    # 在 WSL 中运行
    cat /etc/resolv.conf
    ```
 
 2. **手动设置 DNS**：
+
    ```bash
    # 在 WSL 中运行
    sudo rm /etc/resolv.conf
@@ -202,6 +214,7 @@ WslRegisterDistribution failed with error: 0x800701bc
    ```
 
 3. **防止 DNS 被覆盖**：
+
    ```bash
    # 创建 /etc/wsl.conf
    sudo tee /etc/wsl.conf << EOF
@@ -217,12 +230,14 @@ WslRegisterDistribution failed with error: 0x800701bc
 **解决方案**：
 
 1. **设置默认权限**：
+
    ```bash
    # 在 WSL 中运行
    sudo umask 022
    ```
 
 2. **挂载 Windows 盘符时指定权限**：
+
    ```bash
    # 在 /etc/wsl.conf 中添加
    [automount]

@@ -58,7 +58,7 @@ sed -i 's/\r$//' script.sh
 **常见混淆：**
 
 | 操作 | Bash | PowerShell |
-|------|------|------------|
+| ------ | ------ | ------------ |
 | 列出文件 | `ls` | `Get-ChildItem` 或 `ls`（别名） |
 | 删除文件 | `rm file` | `Remove-Item file` |
 | 复制文件 | `cp src dest` | `Copy-Item src dest` |

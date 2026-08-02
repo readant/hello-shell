@@ -23,7 +23,7 @@ Get-ChildItem | Where-Object { $_.Extension -eq ".txt" } | Measure-Object
 ### 关键区别
 
 | 特性 | Bash | PowerShell |
-|------|------|------------|
+| ------ | ------ | ------------ |
 | 数据处理 | 文本流 | 对象 |
 | 命令格式 | `命令 选项 参数` | `Verb-Noun 参数` |
 | 输出格式 | 纯文本 | .NET 对象 |

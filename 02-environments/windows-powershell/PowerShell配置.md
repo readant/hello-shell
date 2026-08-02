@@ -22,6 +22,7 @@ Get-Host | Select-Object Version
 ```
 
 **推荐版本**：
+
 - PowerShell 5.1（Windows 11 自带）
 - PowerShell 7+（跨平台版本，推荐安装）
 
@@ -45,6 +46,7 @@ Set-ExecutionPolicy -ExecutionPolicy Unrestricted -Scope CurrentUser
 ```
 
 **执行策略说明**：
+
 - `Restricted`：禁止所有脚本（默认值）
 - `RemoteSigned`：本地脚本可运行，远程脚本需要签名
 - `Unrestricted`：允许所有脚本，运行前提示
@@ -226,7 +228,7 @@ scoop install pwsh
 ### PowerShell 7 与 Windows PowerShell 的区别
 
 | 特性 | Windows PowerShell 5.1 | PowerShell 7+ |
-|------|------------------------|---------------|
+| ------ | ------------------------ | --------------- |
 | 平台 | Windows Only | Windows、macOS、Linux |
 | .NET 版本 | .NET Framework 4.x | .NET 6+ |
 | 性能 | 一般 | 更好 |
@@ -272,6 +274,7 @@ powershell.exe
 **错误**：`无法加载文件，因为在此系统上禁止运行脚本`
 
 **解决**：
+
 ```powershell
 Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ```
@@ -279,6 +282,7 @@ Set-ExecutionPolicy -ExecutionPolicy RemoteSigned -Scope CurrentUser
 ### 问题 2：中文乱码
 
 **解决**：在 Profile 中添加：
+
 ```powershell
 [Console]::OutputEncoding = [System.Text.Encoding]::UTF8
 $OutputEncoding = [System.Text.Encoding]::UTF8
@@ -288,6 +292,7 @@ chcp 65001
 ### 问题 3：命令找不到
 
 **解决**：检查 PATH 环境变量：
+
 ```powershell
 $env:PATH -split ";"
 
